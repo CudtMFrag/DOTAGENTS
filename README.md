@@ -35,6 +35,7 @@ npx skills add CudtMFrag/DOTAGENTS -a <your-agent-name> -y
 | **skill-publish** | Publish skills to the DOTAGENTS repo and install globally. Covers the full workflow: create skills in UniversalSkill/SpecializedSkill, update README, git commit + push, install via `npx skills add` to all agents. |
 | **colab-cli** | Operate Google Colab via the `colab` CLI (`google-colab-cli`) instead of opening a browser — check compute-unit balance & burn rate (`colab usage`), manage GPU/TPU sessions, run scripts, and prevent GPU leaks. |
 | **ptd-cli** | Operate the PT-Depiler browser extension from the terminal via `ptd` (`pt-plugins/ptd-cli`) — search PT sites, send torrents to downloaders, check user stats, and manage cross-seeding tasks. |
+| **qbt-api** | Operate qBittorrent v5.2+ directly via its official WebUI REST API with Bearer API Key (`QBT_API_KEY`) — check progress/speed/seeds, add magnets, stop/start/delete torrents, and manage trackers with zero third-party CLI dependencies. |
 
 #### 🎯 SpecializedSkill
 
@@ -112,6 +113,7 @@ npx skills add CudtMFrag/DOTAGENTS -a <你的agent名> -y
 | **skill-publish** | 将技能发布到 DOTAGENTS 仓库并全局安装。覆盖完整工作流：在 UniversalSkill/SpecializedSkill 中创建技能、更新 README、Git commit + push、通过 `npx skills add` 安装到所有 agent。 |
 | **colab-cli** | 通过 `colab` CLI（`google-colab-cli`）操作 Google Colab 替代开网页——查询计算单元余额与消耗速率（`colab usage`）、管理 GPU/TPU 会话、远程执行脚本与防止 GPU 泄漏。 |
 | **ptd-cli** | 通过 `ptd` CLI（`pt-plugins/ptd-cli`）操作 PT-Depiler 浏览器扩展——终端搜种、推送下载器、查询站点数据与管理辅种任务。 |
+| **qbt-api** | 通过 qBittorrent v5.2+ 官方 WebUI REST API + Bearer API Key（`QBT_API_KEY`）直接操作 qBittorrent——查看进度/速度/做种、添加磁力、启停/删除种子与管理 Tracker，零第三方 CLI 依赖。 |
 
 #### 🎯 SpecializedSkill（专项技能）
 
